@@ -1,0 +1,28 @@
+# PDFs and partial downloads
+*.pdf
+*.part
+
+# Archives
+*.zip
+
+# Input and output folders
+pdfs/
+translated_hindi/
+translated_english/
+Voter List 53-SAS Nagar (Total)/
+voter_list/
+files_list/
+
+# Caches and logs
+.translation_cache.json
+*.log
+
+# Python / virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS
+.DS_Store
